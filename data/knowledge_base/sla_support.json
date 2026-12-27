@@ -1,0 +1,32 @@
+{
+  "doc_id": "POL-SLA",
+  "title": "Service Level Agreement & Support Channels",
+  "category": "sla",
+  "version": "2026.2",
+  "sections": [
+    {
+      "section_id": "POL-SLA#uptime-targets",
+      "title": "Uptime Guarantees",
+      "tags": ["sla", "uptime", "availability", "downtime", "outage", "99.9", "99.95", "99.99"],
+      "content": "Monthly uptime targets are 99.9% for Starter, 99.95% for Pro, and 99.99% for Enterprise plans. Free tier workspaces do not carry a contractual SLA. Scheduled maintenance windows announced at least 72 hours in advance and customer-side configuration errors are excluded from downtime calculations."
+    },
+    {
+      "section_id": "POL-SLA#service-credits",
+      "title": "SLA Service Credit Schedule",
+      "tags": ["sla credit", "service credit", "compensation", "downtime credit", "claim"],
+      "content": "If monthly uptime falls below the plan target, eligible customers receive service credits: 10% of the monthly fee for uptime between 99.0% and target, 25% for uptime between 95.0% and 98.99%, and 50% for uptime below 95.0%. Credit claims must be submitted within 30 calendar days of the end of the affected month and are applied toward future invoices (maximum 50% of one month's fee)."
+    },
+    {
+      "section_id": "POL-SLA#response-times",
+      "title": "Support Response Time Targets",
+      "tags": ["support", "response time", "sev1", "sev2", "ticket", "hours", "priority", "escalation", "p1"],
+      "content": "Initial support response targets vary by plan and severity. Enterprise: Sev-1 (production down) 15 minutes 24/7, Sev-2 (degraded) 2 hours, Sev-3 (general) 1 business day. Pro: Sev-1 2 hours during extended support hours (6 AM–10 PM UTC), Sev-2 8 business hours, Sev-3 2 business days. Starter: email support within 2 business days. Free: community forum only."
+    },
+    {
+      "section_id": "POL-SLA#support-channels",
+      "title": "Contacting Support and Escalation",
+      "tags": ["contact", "email", "slack", "phone", "ticket", "escalate", "incident", "status page"],
+      "content": "Customers can submit tickets via the Northstar Console or email support@northstarcloud.example. Live platform health and incident updates are posted at status.northstarcloud.example. Enterprise accounts also have access to a dedicated Slack Connect channel and an assigned Technical Account Manager for Sev-1 escalations."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "doc_id": "POL-PRICING",
+  "title": "Subscription Plans, Pricing & Usage Quotas",
+  "category": "pricing",
+  "version": "2026.2",
+  "sections": [
+    {
+      "section_id": "POL-PRICING#plans-overview",
+      "title": "Plan Tiers and Monthly Pricing",
+      "tags": ["pricing", "plan", "cost", "starter", "pro", "enterprise", "free tier", "price", "tier"],
+      "content": "Northstar Cloud offers four tiers: Free ($0/month, 1 workspace, 2 seats, 10 GB storage, 100 monthly credits), Starter ($29/month per workspace, up to 5 seats, 100 GB storage, 2,000 monthly credits), Pro ($99/month per workspace, up to 20 seats, 1 TB storage, 10,000 monthly credits, priority email support), and Enterprise (custom pricing starting at $1,200/month, unlimited seats, SSO/SCIM, dedicated Slack channel, and custom SLA)."
+    },
+    {
+      "section_id": "POL-PRICING#annual-discount",
+      "title": "Annual Billing Discount",
+      "tags": ["annual", "yearly", "discount", "save", "billing cycle", "commitment"],
+      "content": "Paying annually provides a 20% discount on Starter and Pro plans compared to monthly billing. For example, Starter billed annually costs $278.40 per year ($23.20/month equivalent) and Pro billed annually costs $950.40 per year ($79.20/month equivalent). Annual discounts cannot be combined with promotional startup coupons."
+    },
+    {
+      "section_id": "POL-PRICING#overages-quotas",
+      "title": "Usage Overages and Spend Caps",
+      "tags": ["overage", "quota", "limit", "credits", "spend cap", "alert", "rate limit", "storage"],
+      "content": "Additional compute credits beyond a plan's monthly allowance are billed at $0.015 per credit on Starter and $0.012 per credit on Pro. Extra object storage is billed at $0.08 per GB per month. Admins can configure automated usage alerts at 50%, 80%, and 100% of quota and enable a hard monthly spend cap in Billing > Usage Limits to prevent unexpected overage bills."
+    },
+    {
+      "section_id": "POL-PRICING#plan-changes",
+      "title": "Upgrading and Downgrading Plans",
+      "tags": ["upgrade", "downgrade", "switch plan", "prorated", "cancel subscription"],
+      "content": "Plan upgrades take effect immediately and are billed on a prorated basis for the remainder of the current billing cycle. Downgrades take effect at the start of the next billing cycle; no mid-cycle cash refunds are issued for downgrades, and workspaces must be within the target tier's seat and storage limits before the downgrade completes."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "doc_id": "POL-AUP",
+  "title": "Acceptable Use & Service Boundaries",
+  "category": "aup",
+  "version": "2026.2",
+  "sections": [
+    {
+      "section_id": "POL-AUP#prohibited-activities",
+      "title": "Prohibited Activities",
+      "tags": ["acceptable use", "prohibited", "ban", "mining", "crypto", "phishing", "spam", "abuse", "ddos"],
+      "content": "Northstar Cloud prohibits using its infrastructure for unauthorized security testing, DDoS attacks, malware distribution, credential phishing, bulk unsolicited spam, illegal content hosting, or cryptocurrency mining. Violations result in immediate workload suspension and may lead to permanent account termination without refund."
+    },
+    {
+      "section_id": "POL-AUP#rate-limits-fair-use",
+      "title": "API Rate Limits and Fair Use",
+      "tags": ["rate limit", "rpm", "throttle", "429", "fair use", "burst", "concurrency"],
+      "content": "Default API rate limits are 60 requests per minute (RPM) on Free, 300 RPM on Starter, 1,200 RPM on Pro, and custom limits (default 5,000 RPM) on Enterprise. Requests exceeding the limit receive HTTP 429 with a Retry-After header. Enterprise customers can request temporary burst increases 48 hours ahead of planned launches."
+    },
+    {
+      "section_id": "POL-AUP#assistant-remit",
+      "title": "Assistant Remit and Escalation Boundaries",
+      "tags": ["remit", "scope", "assistant", "policy", "legal advice", "account actions"],
+      "content": "This assistant only answers questions grounded in published Northstar Cloud documentation covering plans, billing, SLAs, security compliance, account access, and acceptable use. It cannot execute account changes, issue refunds directly, view private customer billing records, or provide legal, financial, or medical advice. For account-specific actions, contact support@northstarcloud.example."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "doc_id": "POL-ACCOUNT",
+  "title": "Account Access, Authentication & Roles",
+  "category": "account",
+  "version": "2026.2",
+  "sections": [
+    {
+      "section_id": "POL-ACCOUNT#mfa-sso",
+      "title": "MFA, SSO and SCIM Provisioning",
+      "tags": ["mfa", "2fa", "two factor", "sso", "saml", "oidc", "scim", "okta", "login", "authentication"],
+      "content": "Multi-factor authentication (TOTP authenticator apps and FIDO2/WebAuthn hardware keys) is available on all plans and can be enforced workspace-wide starting on the Pro plan. SAML 2.0 and OIDC Single Sign-On (SSO) plus SCIM 2.0 automated user provisioning are included on the Enterprise plan and integrate with Okta, Microsoft Entra ID, and Google Workspace."
+    },
+    {
+      "section_id": "POL-ACCOUNT#rbac-roles",
+      "title": "Workspace Roles and Permissions",
+      "tags": ["role", "rbac", "owner", "admin", "member", "viewer", "billing role", "permissions", "seat"],
+      "content": "Northstar Cloud defines five roles: Owner (full control including workspace deletion and ownership transfer), Admin (user and project management, no deletion), Billing Manager (invoices, payment methods, plan upgrades only), Developer (create and deploy resources), and Viewer (read-only access to dashboards and logs). Each active member except Billing Manager counts toward the plan seat limit."
+    },
+    {
+      "section_id": "POL-ACCOUNT#api-keys",
+      "title": "API Key Rotation and Scoping",
+      "tags": ["api key", "token", "rotate", "revoke", "scope", "secret", "expiry"],
+      "content": "API keys are scoped to individual projects with configurable read/write permissions and optional expiration windows of 30, 90, or 365 days. Keys are shown only once at creation and stored as SHA-256 hashes. Compromised keys should be revoked immediately in Settings > API Keys; revocation propagates across all edge regions within 60 seconds."
+    },
+    {
+      "section_id": "POL-ACCOUNT#password-recovery",
+      "title": "Account Lockout and Recovery",
+      "tags": ["password", "reset", "locked", "lockout", "recover", "lost mfa", "recovery code"],
+      "content": "After 5 consecutive failed sign-in attempts, an account is temporarily locked for 15 minutes. Password reset links expire after 30 minutes and invalidate all active sessions upon reset. Users who lose access to their MFA device must use one of their 10 single-use recovery codes or request a workspace Owner to reset MFA after identity verification."
+    }
+  ]
+}

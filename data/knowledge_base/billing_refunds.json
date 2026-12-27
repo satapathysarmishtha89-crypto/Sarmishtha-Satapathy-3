@@ -1,0 +1,32 @@
+{
+  "doc_id": "POL-BILLING",
+  "title": "Billing, Refunds & Invoices Policy",
+  "category": "billing",
+  "version": "2026.2",
+  "sections": [
+    {
+      "section_id": "POL-BILLING#refund-window",
+      "title": "Refund Eligibility and Window",
+      "tags": ["refund", "money back", "cancel", "annual", "monthly", "billing", "window"],
+      "content": "Monthly subscriptions may be refunded within 14 calendar days of the initial purchase if total API and compute usage does not exceed 500 credits. Annual subscriptions are eligible for a prorated refund within 30 calendar days of purchase or renewal. Refunds are issued to the original payment method within 5 to 7 business days after approval. One-time onboarding fees, domain registrations, and overage charges from completed billing cycles are non-refundable."
+    },
+    {
+      "section_id": "POL-BILLING#payment-methods",
+      "title": "Accepted Payment Methods and Invoicing",
+      "tags": ["payment", "invoice", "credit card", "wire", "ach", "purchase order", "net-30", "currency"],
+      "content": "Northstar Cloud accepts Visa, Mastercard, American Express, and ACH bank transfers in USD for all self-serve plans. Enterprise accounts spending at least $2,500 per month may pay via wire transfer or Purchase Order with Net-30 invoice terms. Invoices are generated on the 1st of each month UTC and emailed to the billing contact listed in Workspace Settings."
+    },
+    {
+      "section_id": "POL-BILLING#failed-payments",
+      "title": "Failed Payments and Grace Period",
+      "tags": ["failed payment", "declined", "grace period", "dunning", "suspension", "past due", "retry"],
+      "content": "If an automatic renewal charge fails, Northstar retries the payment method 3 times over 10 calendar days (days 1, 4, and 8). During this 14-day grace period, services remain active while banners notify workspace admins. If payment is still outstanding after day 14, compute workloads are paused in read-only mode. Accounts unpaid after 30 days are scheduled for suspension; data is retained for 30 additional days before permanent deletion."
+    },
+    {
+      "section_id": "POL-BILLING#billing-disputes",
+      "title": "Billing Disputes and Credit Adjustments",
+      "tags": ["dispute", "charge", "overcharge", "billing error", "adjustment", "receipt"],
+      "content": "Billing discrepancies must be reported within 60 days of the invoice date via the Billing Support form with the invoice ID and affected line items. Approved adjustments are applied as account credits on the next invoice unless a refund to the original card is required by law or requested within the refund window."
+    }
+  ]
+}
